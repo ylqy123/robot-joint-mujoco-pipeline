@@ -1,0 +1,10 @@
+# Core scientific & visualization stack
+numpy
+scipy
+pandas
+matplotlib
+
+# Robotics simulation & dynamics (install on Day 6 / Day 21)
+# mujoco
+# pin
+# imageio
